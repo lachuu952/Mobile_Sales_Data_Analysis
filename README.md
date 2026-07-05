@@ -25,3 +25,6 @@ An interactive Power BI dashboard that analyzes mobile sales performance across 
 - Total Quantity Sold: 19K
 - Total Transactions: 4K
 
+- ## Screenshot of DashBoard : 
+- https://github.com/lachuu952/Mobile_Sales_Data_Analysis/blob/main/Mobilesales_dashboard.png
+
